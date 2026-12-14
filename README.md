@@ -6,9 +6,9 @@ Facebook integration for Nintendo DSi Camera Revival (kinda)
 This is such a niche feature that no one bothered to revive, so I decided to do that.
 <table align="center">
   <tr><th colspan="2">Images</th></tr>
-  <tr><td><img src="https://img.idkwh.ct8.pl/fb_twl/img1.jpg" width="320" height="240"></td><td><img src="https://img.idkwh.ct8.pl/fb_twl/img2.jpg" width="320" height="240"></td>
+  <tr><td><img src="https://assets.idkwhereisthis.name/fb_twl/img1.jpg" width="320" height="240"></td><td><img src="https://assets.idkwhereisthis.name/fb_twl/img2.jpg" width="320" height="240"></td>
   </tr>
-  <tr><td><img src="https://img.idkwh.ct8.pl/fb_twl/img3.jpg" width="320" height="240"></td><td><img src="https://img.idkwh.ct8.pl/fb_twl/log1.png" width="320" height="240"></td>
+  <tr><td><img src="https://assets.idkwhereisthis.name/fb_twl/img3.jpg" width="320" height="240"></td><td><img src="https://assets.idkwhereisthis.name/fb_twl/log1.png" width="320" height="240"></td>
   </tr>
 </table>
 
